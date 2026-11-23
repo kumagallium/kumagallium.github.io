@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-22T05:25:52+00:00",
+  "generated_at": "2026-11-23T06:01:57+00:00",
   "user": {
     "login": "kumagallium",
     "name": "kumagallium",
@@ -11,38 +11,6 @@
     "created_at": "2013-07-17T01:29:55Z"
   },
   "repos": [
-    {
-      "name": "starrydata-stats",
-      "description": "Aggregation toolkit and auto-updating bilingual dashboard for the Starrydata materials-science dataset",
-      "html_url": "https://github.com/kumagallium/starrydata-stats",
-      "homepage": "https://kumagallium.github.io/starrydata-stats/",
-      "language": "HTML",
-      "stars": 0,
-      "forks": 0,
-      "topics": [
-        "dashboard",
-        "data-visualization",
-        "dataset",
-        "materials-informatics",
-        "materials-science",
-        "starrydata",
-        "thermoelectrics"
-      ],
-      "created_at": "2026-07-20",
-      "pushed_at": "2026-11-22"
-    },
-    {
-      "name": "asterism",
-      "description": "CSV -> RDF -> SPARQL/MCP. PROV-O first-class. Self-hostable, sovereignty-first.",
-      "html_url": "https://github.com/kumagallium/asterism",
-      "homepage": "https://kumagallium.github.io/asterism/",
-      "language": "Python",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "created_at": "2026-05-27",
-      "pushed_at": "2026-11-21"
-    },
     {
       "name": "Graphium",
       "description": "Your memory, for every AI. A local-first notebook that Claude, ChatGPT and other MCP clients can read and write, with every line traceable to its source (PROV-DM).",
@@ -69,7 +37,39 @@
         "zettelkasten"
       ],
       "created_at": "2026-03-23",
-      "pushed_at": "2026-11-21"
+      "pushed_at": "2026-11-23"
+    },
+    {
+      "name": "starrydata-stats",
+      "description": "Aggregation toolkit and auto-updating bilingual dashboard for the Starrydata materials-science dataset",
+      "html_url": "https://github.com/kumagallium/starrydata-stats",
+      "homepage": "https://kumagallium.github.io/starrydata-stats/",
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "dashboard",
+        "data-visualization",
+        "dataset",
+        "materials-informatics",
+        "materials-science",
+        "starrydata",
+        "thermoelectrics"
+      ],
+      "created_at": "2026-07-20",
+      "pushed_at": "2026-11-23"
+    },
+    {
+      "name": "asterism",
+      "description": "CSV -> RDF -> SPARQL/MCP. PROV-O first-class. Self-hostable, sovereignty-first.",
+      "html_url": "https://github.com/kumagallium/asterism",
+      "homepage": "https://kumagallium.github.io/asterism/",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "created_at": "2026-05-27",
+      "pushed_at": "2026-11-22"
     },
     {
       "name": "Crucible",
@@ -478,19 +478,15 @@
       },
       {
         "year": 2026,
-        "commits": 7004,
-        "pull_requests": 2469,
+        "commits": 7027,
+        "pull_requests": 2474,
         "issues": 4,
         "reviews": 0,
         "repositories": 10,
-        "total": 9487
+        "total": 9515
       }
     ],
     "calendar": [
-      {
-        "date": "2025-11-23",
-        "count": 0
-      },
       {
         "date": "2025-11-24",
         "count": 0
@@ -1941,17 +1937,21 @@
       },
       {
         "date": "2026-11-21",
-        "count": 9
+        "count": 10
       },
       {
         "date": "2026-11-22",
-        "count": 1
+        "count": 19
+      },
+      {
+        "date": "2026-11-23",
+        "count": 9
       }
     ]
   },
   "totals": {
     "repos": 23,
     "stars": 10,
-    "contributions": 9811
+    "contributions": 9839
   }
 }
