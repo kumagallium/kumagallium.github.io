@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-24T08:42:23+00:00",
+  "generated_at": "2026-11-25T07:16:11+00:00",
   "user": {
     "login": "kumagallium",
     "name": "kumagallium",
@@ -37,7 +37,7 @@
         "zettelkasten"
       ],
       "created_at": "2026-03-23",
-      "pushed_at": "2026-11-24"
+      "pushed_at": "2026-11-25"
     },
     {
       "name": "starrydata-stats",
@@ -57,7 +57,7 @@
         "thermoelectrics"
       ],
       "created_at": "2026-07-20",
-      "pushed_at": "2026-11-24"
+      "pushed_at": "2026-11-25"
     },
     {
       "name": "asterism",
@@ -69,7 +69,19 @@
       "forks": 0,
       "topics": [],
       "created_at": "2026-05-27",
-      "pushed_at": "2026-11-23"
+      "pushed_at": "2026-11-24"
+    },
+    {
+      "name": "e4m-mcp",
+      "description": "材料科学に特化した MCP サーバー群 / MCP servers for materials science",
+      "html_url": "https://github.com/kumagallium/e4m-mcp",
+      "homepage": null,
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "created_at": "2026-03-11",
+      "pushed_at": "2026-11-24"
     },
     {
       "name": "Crucible",
@@ -82,18 +94,6 @@
       "topics": [],
       "created_at": "2026-03-14",
       "pushed_at": "2026-11-21"
-    },
-    {
-      "name": "e4m-mcp",
-      "description": "材料科学に特化した MCP サーバー群 / MCP servers for materials science",
-      "html_url": "https://github.com/kumagallium/e4m-mcp",
-      "homepage": null,
-      "language": "Python",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "created_at": "2026-03-11",
-      "pushed_at": "2026-11-20"
     },
     {
       "name": "ouchi-theater-support",
@@ -478,19 +478,15 @@
       },
       {
         "year": 2026,
-        "commits": 7136,
-        "pull_requests": 2512,
+        "commits": 7219,
+        "pull_requests": 2537,
         "issues": 4,
         "reviews": 0,
         "repositories": 10,
-        "total": 9662
+        "total": 9770
       }
     ],
     "calendar": [
-      {
-        "date": "2025-11-25",
-        "count": 0
-      },
       {
         "date": "2025-11-26",
         "count": 0
@@ -1945,13 +1941,17 @@
       },
       {
         "date": "2026-11-24",
-        "count": 145
+        "count": 184
+      },
+      {
+        "date": "2026-11-25",
+        "count": 69
       }
     ]
   },
   "totals": {
     "repos": 23,
     "stars": 11,
-    "contributions": 9986
+    "contributions": 10094
   }
 }
