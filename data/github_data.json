@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T06:35:00+00:00",
+  "generated_at": "2026-11-29T05:55:31+00:00",
   "user": {
     "login": "kumagallium",
     "name": "kumagallium",
@@ -11,6 +11,26 @@
     "created_at": "2013-07-17T01:29:55Z"
   },
   "repos": [
+    {
+      "name": "starrydata-stats",
+      "description": "Aggregation toolkit and auto-updating bilingual dashboard for the Starrydata materials-science dataset",
+      "html_url": "https://github.com/kumagallium/starrydata-stats",
+      "homepage": "https://kumagallium.github.io/starrydata-stats/",
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "dashboard",
+        "data-visualization",
+        "dataset",
+        "materials-informatics",
+        "materials-science",
+        "starrydata",
+        "thermoelectrics"
+      ],
+      "created_at": "2026-07-20",
+      "pushed_at": "2026-11-29"
+    },
     {
       "name": "Graphium",
       "description": "Your memory, for every AI. A local-first notebook that Claude, ChatGPT and other MCP clients can read and write, with every line traceable to its source (PROV-DM).",
@@ -37,26 +57,6 @@
         "zettelkasten"
       ],
       "created_at": "2026-03-23",
-      "pushed_at": "2026-11-28"
-    },
-    {
-      "name": "starrydata-stats",
-      "description": "Aggregation toolkit and auto-updating bilingual dashboard for the Starrydata materials-science dataset",
-      "html_url": "https://github.com/kumagallium/starrydata-stats",
-      "homepage": "https://kumagallium.github.io/starrydata-stats/",
-      "language": "HTML",
-      "stars": 0,
-      "forks": 0,
-      "topics": [
-        "dashboard",
-        "data-visualization",
-        "dataset",
-        "materials-informatics",
-        "materials-science",
-        "starrydata",
-        "thermoelectrics"
-      ],
-      "created_at": "2026-07-20",
       "pushed_at": "2026-11-28"
     },
     {
@@ -478,19 +478,15 @@
       },
       {
         "year": 2026,
-        "commits": 7354,
-        "pull_requests": 2589,
+        "commits": 7376,
+        "pull_requests": 2595,
         "issues": 4,
         "reviews": 0,
         "repositories": 10,
-        "total": 9957
+        "total": 9985
       }
     ],
     "calendar": [
-      {
-        "date": "2025-11-29",
-        "count": 0
-      },
       {
         "date": "2025-11-30",
         "count": 0
@@ -1945,13 +1941,17 @@
       },
       {
         "date": "2026-11-28",
-        "count": 29
+        "count": 54
+      },
+      {
+        "date": "2026-11-29",
+        "count": 3
       }
     ]
   },
   "totals": {
     "repos": 23,
     "stars": 12,
-    "contributions": 10281
+    "contributions": 10309
   }
 }
