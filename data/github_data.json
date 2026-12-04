@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T23:59:09+00:00",
+  "generated_at": "2026-12-04T13:22:52+00:00",
   "user": {
     "login": "kumagallium",
     "name": "kumagallium",
@@ -11,6 +11,18 @@
     "created_at": "2013-07-17T01:29:55Z"
   },
   "repos": [
+    {
+      "name": "asterism",
+      "description": "CSV -> RDF -> SPARQL/MCP. PROV-O first-class. Self-hostable, sovereignty-first.",
+      "html_url": "https://github.com/kumagallium/asterism",
+      "homepage": "https://kumagallium.github.io/asterism/",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "created_at": "2026-05-27",
+      "pushed_at": "2026-12-04"
+    },
     {
       "name": "Graphium",
       "description": "Your memory, for every AI. A local-first notebook that Claude, ChatGPT and other MCP clients can read and write, with every line traceable to its source (PROV-DM).",
@@ -37,7 +49,19 @@
         "zettelkasten"
       ],
       "created_at": "2026-03-23",
-      "pushed_at": "2026-12-03"
+      "pushed_at": "2026-12-04"
+    },
+    {
+      "name": "personal_gpt",
+      "description": null,
+      "html_url": "https://github.com/kumagallium/personal_gpt",
+      "homepage": null,
+      "language": "Vue",
+      "stars": 2,
+      "forks": 0,
+      "topics": [],
+      "created_at": "2023-02-05",
+      "pushed_at": "2026-12-04"
     },
     {
       "name": "starrydata-stats",
@@ -57,7 +81,7 @@
         "thermoelectrics"
       ],
       "created_at": "2026-07-20",
-      "pushed_at": "2026-12-03"
+      "pushed_at": "2026-12-04"
     },
     {
       "name": "graphium-gallery",
@@ -82,30 +106,6 @@
       "topics": [],
       "created_at": "2021-11-23",
       "pushed_at": "2026-12-03"
-    },
-    {
-      "name": "asterism",
-      "description": "CSV -> RDF -> SPARQL/MCP. PROV-O first-class. Self-hostable, sovereignty-first.",
-      "html_url": "https://github.com/kumagallium/asterism",
-      "homepage": "https://kumagallium.github.io/asterism/",
-      "language": "Python",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "created_at": "2026-05-27",
-      "pushed_at": "2026-12-03"
-    },
-    {
-      "name": "personal_gpt",
-      "description": null,
-      "html_url": "https://github.com/kumagallium/personal_gpt",
-      "homepage": null,
-      "language": "Vue",
-      "stars": 2,
-      "forks": 0,
-      "topics": [],
-      "created_at": "2023-02-05",
-      "pushed_at": "2026-12-02"
     },
     {
       "name": "geo-logo",
@@ -349,11 +349,11 @@
       "count": 4
     },
     {
-      "name": "JavaScript",
+      "name": "Vue",
       "count": 2
     },
     {
-      "name": "Vue",
+      "name": "JavaScript",
       "count": 2
     },
     {
@@ -490,19 +490,15 @@
       },
       {
         "year": 2026,
-        "commits": 7994,
-        "pull_requests": 2759,
+        "commits": 8028,
+        "pull_requests": 2774,
         "issues": 4,
         "reviews": 0,
         "repositories": 11,
-        "total": 10768
+        "total": 10817
       }
     ],
     "calendar": [
-      {
-        "date": "2025-12-04",
-        "count": 0
-      },
       {
         "date": "2025-12-05",
         "count": 0
@@ -1957,13 +1953,17 @@
       },
       {
         "date": "2026-12-03",
-        "count": 153
+        "count": 155
+      },
+      {
+        "date": "2026-12-04",
+        "count": 47
       }
     ]
   },
   "totals": {
     "repos": 24,
     "stars": 13,
-    "contributions": 11092
+    "contributions": 11141
   }
 }
