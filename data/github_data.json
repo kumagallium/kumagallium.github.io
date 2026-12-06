@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T06:20:57+00:00",
+  "generated_at": "2026-12-06T06:05:21+00:00",
   "user": {
     "login": "kumagallium",
     "name": "kumagallium",
@@ -11,6 +11,26 @@
     "created_at": "2013-07-17T01:29:55Z"
   },
   "repos": [
+    {
+      "name": "starrydata-stats",
+      "description": "Aggregation toolkit and auto-updating bilingual dashboard for the Starrydata materials-science dataset",
+      "html_url": "https://github.com/kumagallium/starrydata-stats",
+      "homepage": "https://kumagallium.github.io/starrydata-stats/",
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "dashboard",
+        "data-visualization",
+        "dataset",
+        "materials-informatics",
+        "materials-science",
+        "starrydata",
+        "thermoelectrics"
+      ],
+      "created_at": "2026-07-20",
+      "pushed_at": "2026-12-06"
+    },
     {
       "name": "Graphium",
       "description": "Your memory, for every AI. A local-first notebook that Claude, ChatGPT and other MCP clients can read and write, with every line traceable to its source (PROV-DM).",
@@ -37,7 +57,7 @@
         "zettelkasten"
       ],
       "created_at": "2026-03-23",
-      "pushed_at": "2026-12-05"
+      "pushed_at": "2026-12-06"
     },
     {
       "name": "labmine-front",
@@ -49,26 +69,6 @@
       "forks": 0,
       "topics": [],
       "created_at": "2021-09-29",
-      "pushed_at": "2026-12-05"
-    },
-    {
-      "name": "starrydata-stats",
-      "description": "Aggregation toolkit and auto-updating bilingual dashboard for the Starrydata materials-science dataset",
-      "html_url": "https://github.com/kumagallium/starrydata-stats",
-      "homepage": "https://kumagallium.github.io/starrydata-stats/",
-      "language": "HTML",
-      "stars": 0,
-      "forks": 0,
-      "topics": [
-        "dashboard",
-        "data-visualization",
-        "dataset",
-        "materials-informatics",
-        "materials-science",
-        "starrydata",
-        "thermoelectrics"
-      ],
-      "created_at": "2026-07-20",
       "pushed_at": "2026-12-05"
     },
     {
@@ -490,19 +490,15 @@
       },
       {
         "year": 2026,
-        "commits": 8038,
-        "pull_requests": 2778,
+        "commits": 8095,
+        "pull_requests": 2794,
         "issues": 4,
         "reviews": 0,
         "repositories": 11,
-        "total": 10831
+        "total": 10904
       }
     ],
     "calendar": [
-      {
-        "date": "2025-12-06",
-        "count": 0
-      },
       {
         "date": "2025-12-07",
         "count": 0
@@ -1957,13 +1953,17 @@
       },
       {
         "date": "2026-12-05",
-        "count": 3
+        "count": 69
+      },
+      {
+        "date": "2026-12-06",
+        "count": 7
       }
     ]
   },
   "totals": {
     "repos": 24,
     "stars": 13,
-    "contributions": 11155
+    "contributions": 11228
   }
 }
