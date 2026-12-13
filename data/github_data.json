@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T13:52:52+00:00",
+  "generated_at": "2026-12-13T11:56:29+00:00",
   "user": {
     "login": "kumagallium",
     "name": "kumagallium",
@@ -11,6 +11,38 @@
     "created_at": "2013-07-17T01:29:55Z"
   },
   "repos": [
+    {
+      "name": "vue_photo_organizer",
+      "description": null,
+      "html_url": "https://github.com/kumagallium/vue_photo_organizer",
+      "homepage": null,
+      "language": "Vue",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "created_at": "2021-11-23",
+      "pushed_at": "2026-12-13"
+    },
+    {
+      "name": "starrydata-stats",
+      "description": "Aggregation toolkit and auto-updating bilingual dashboard for the Starrydata materials-science dataset",
+      "html_url": "https://github.com/kumagallium/starrydata-stats",
+      "homepage": "https://kumagallium.github.io/starrydata-stats/",
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "dashboard",
+        "data-visualization",
+        "dataset",
+        "materials-informatics",
+        "materials-science",
+        "starrydata",
+        "thermoelectrics"
+      ],
+      "created_at": "2026-07-20",
+      "pushed_at": "2026-12-13"
+    },
     {
       "name": "Graphium",
       "description": "Your memory, for every AI. A local-first notebook that Claude, ChatGPT and other MCP clients can read and write, with every line traceable to its source (PROV-DM).",
@@ -37,26 +69,18 @@
         "zettelkasten"
       ],
       "created_at": "2026-03-23",
-      "pushed_at": "2026-12-12"
+      "pushed_at": "2026-12-13"
     },
     {
-      "name": "starrydata-stats",
-      "description": "Aggregation toolkit and auto-updating bilingual dashboard for the Starrydata materials-science dataset",
-      "html_url": "https://github.com/kumagallium/starrydata-stats",
-      "homepage": "https://kumagallium.github.io/starrydata-stats/",
-      "language": "HTML",
-      "stars": 0,
+      "name": "personal_gpt",
+      "description": null,
+      "html_url": "https://github.com/kumagallium/personal_gpt",
+      "homepage": null,
+      "language": "Vue",
+      "stars": 2,
       "forks": 0,
-      "topics": [
-        "dashboard",
-        "data-visualization",
-        "dataset",
-        "materials-informatics",
-        "materials-science",
-        "starrydata",
-        "thermoelectrics"
-      ],
-      "created_at": "2026-07-20",
+      "topics": [],
+      "created_at": "2023-02-05",
       "pushed_at": "2026-12-12"
     },
     {
@@ -106,30 +130,6 @@
       "topics": [],
       "created_at": "2026-05-27",
       "pushed_at": "2026-12-10"
-    },
-    {
-      "name": "personal_gpt",
-      "description": null,
-      "html_url": "https://github.com/kumagallium/personal_gpt",
-      "homepage": null,
-      "language": "Vue",
-      "stars": 2,
-      "forks": 0,
-      "topics": [],
-      "created_at": "2023-02-05",
-      "pushed_at": "2026-12-09"
-    },
-    {
-      "name": "vue_photo_organizer",
-      "description": null,
-      "html_url": "https://github.com/kumagallium/vue_photo_organizer",
-      "homepage": null,
-      "language": "Vue",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "created_at": "2021-11-23",
-      "pushed_at": "2026-12-08"
     },
     {
       "name": "e4m-mcp",
@@ -361,11 +361,11 @@
       "count": 4
     },
     {
-      "name": "JavaScript",
+      "name": "Vue",
       "count": 2
     },
     {
-      "name": "Vue",
+      "name": "JavaScript",
       "count": 2
     },
     {
@@ -502,19 +502,15 @@
       },
       {
         "year": 2026,
-        "commits": 8689,
-        "pull_requests": 2995,
+        "commits": 8696,
+        "pull_requests": 3001,
         "issues": 5,
         "reviews": 0,
         "repositories": 12,
-        "total": 11701
+        "total": 11714
       }
     ],
     "calendar": [
-      {
-        "date": "2025-12-13",
-        "count": 0
-      },
       {
         "date": "2025-12-14",
         "count": 0
@@ -1969,13 +1965,17 @@
       },
       {
         "date": "2026-12-12",
-        "count": 15
+        "count": 17
+      },
+      {
+        "date": "2026-12-13",
+        "count": 11
       }
     ]
   },
   "totals": {
     "repos": 25,
     "stars": 13,
-    "contributions": 12025
+    "contributions": 12038
   }
 }
