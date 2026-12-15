@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T12:45:05+00:00",
+  "generated_at": "2026-12-15T18:36:09+00:00",
   "user": {
     "login": "kumagallium",
     "name": "kumagallium",
@@ -11,6 +11,26 @@
     "created_at": "2013-07-17T01:29:55Z"
   },
   "repos": [
+    {
+      "name": "starrydata-stats",
+      "description": "Aggregation toolkit and auto-updating bilingual dashboard for the Starrydata materials-science dataset",
+      "html_url": "https://github.com/kumagallium/starrydata-stats",
+      "homepage": "https://kumagallium.github.io/starrydata-stats/",
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "dashboard",
+        "data-visualization",
+        "dataset",
+        "materials-informatics",
+        "materials-science",
+        "starrydata",
+        "thermoelectrics"
+      ],
+      "created_at": "2026-07-20",
+      "pushed_at": "2026-12-15"
+    },
     {
       "name": "Graphium",
       "description": "Your memory, for every AI. A local-first notebook that Claude, ChatGPT and other MCP clients can read and write, with every line traceable to its source (PROV-DM).",
@@ -37,26 +57,18 @@
         "zettelkasten"
       ],
       "created_at": "2026-03-23",
-      "pushed_at": "2026-12-14"
+      "pushed_at": "2026-12-15"
     },
     {
-      "name": "starrydata-stats",
-      "description": "Aggregation toolkit and auto-updating bilingual dashboard for the Starrydata materials-science dataset",
-      "html_url": "https://github.com/kumagallium/starrydata-stats",
-      "homepage": "https://kumagallium.github.io/starrydata-stats/",
-      "language": "HTML",
+      "name": "asterism",
+      "description": "CSV -> RDF -> SPARQL/MCP. PROV-O first-class. Self-hostable, sovereignty-first.",
+      "html_url": "https://github.com/kumagallium/asterism",
+      "homepage": "https://kumagallium.github.io/asterism/",
+      "language": "Python",
       "stars": 0,
       "forks": 0,
-      "topics": [
-        "dashboard",
-        "data-visualization",
-        "dataset",
-        "materials-informatics",
-        "materials-science",
-        "starrydata",
-        "thermoelectrics"
-      ],
-      "created_at": "2026-07-20",
+      "topics": [],
+      "created_at": "2026-05-27",
       "pushed_at": "2026-12-14"
     },
     {
@@ -117,18 +129,6 @@
       "forks": 0,
       "topics": [],
       "created_at": "2026-08-20",
-      "pushed_at": "2026-12-10"
-    },
-    {
-      "name": "asterism",
-      "description": "CSV -> RDF -> SPARQL/MCP. PROV-O first-class. Self-hostable, sovereignty-first.",
-      "html_url": "https://github.com/kumagallium/asterism",
-      "homepage": "https://kumagallium.github.io/asterism/",
-      "language": "Python",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "created_at": "2026-05-27",
       "pushed_at": "2026-12-10"
     },
     {
@@ -502,19 +502,15 @@
       },
       {
         "year": 2026,
-        "commits": 8703,
-        "pull_requests": 3006,
+        "commits": 8771,
+        "pull_requests": 3041,
         "issues": 5,
         "reviews": 0,
         "repositories": 12,
-        "total": 11726
+        "total": 11829
       }
     ],
     "calendar": [
-      {
-        "date": "2025-12-15",
-        "count": 0
-      },
       {
         "date": "2025-12-16",
         "count": 0
@@ -1969,13 +1965,17 @@
       },
       {
         "date": "2026-12-14",
-        "count": 12
+        "count": 29
+      },
+      {
+        "date": "2026-12-15",
+        "count": 86
       }
     ]
   },
   "totals": {
     "repos": 25,
     "stars": 13,
-    "contributions": 12050
+    "contributions": 12153
   }
 }
