@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T03:52:33+00:00",
+  "generated_at": "2026-12-21T04:16:31+00:00",
   "user": {
     "login": "kumagallium",
     "name": "kumagallium",
@@ -37,7 +37,19 @@
         "zettelkasten"
       ],
       "created_at": "2026-03-23",
-      "pushed_at": "2026-12-20"
+      "pushed_at": "2026-12-21"
+    },
+    {
+      "name": "labmine-front",
+      "description": null,
+      "html_url": "https://github.com/kumagallium/labmine-front",
+      "homepage": null,
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "created_at": "2021-09-29",
+      "pushed_at": "2026-12-21"
     },
     {
       "name": "starrydata-stats",
@@ -57,7 +69,19 @@
         "thermoelectrics"
       ],
       "created_at": "2026-07-20",
-      "pushed_at": "2026-12-19"
+      "pushed_at": "2026-12-21"
+    },
+    {
+      "name": "vue_photo_organizer",
+      "description": null,
+      "html_url": "https://github.com/kumagallium/vue_photo_organizer",
+      "homepage": null,
+      "language": "Vue",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "created_at": "2021-11-23",
+      "pushed_at": "2026-12-20"
     },
     {
       "name": "personal_gpt",
@@ -130,30 +154,6 @@
       "topics": [],
       "created_at": "2026-05-27",
       "pushed_at": "2026-12-16"
-    },
-    {
-      "name": "vue_photo_organizer",
-      "description": null,
-      "html_url": "https://github.com/kumagallium/vue_photo_organizer",
-      "homepage": null,
-      "language": "Vue",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "created_at": "2021-11-23",
-      "pushed_at": "2026-12-13"
-    },
-    {
-      "name": "labmine-front",
-      "description": null,
-      "html_url": "https://github.com/kumagallium/labmine-front",
-      "homepage": null,
-      "language": "JavaScript",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "created_at": "2021-09-29",
-      "pushed_at": "2026-12-12"
     },
     {
       "name": "e4m-mcp",
@@ -361,11 +361,11 @@
       "count": 4
     },
     {
-      "name": "Vue",
+      "name": "JavaScript",
       "count": 2
     },
     {
-      "name": "JavaScript",
+      "name": "Vue",
       "count": 2
     },
     {
@@ -502,19 +502,15 @@
       },
       {
         "year": 2026,
-        "commits": 8981,
-        "pull_requests": 3126,
+        "commits": 9026,
+        "pull_requests": 3150,
         "issues": 5,
         "reviews": 0,
         "repositories": 12,
-        "total": 12124
+        "total": 12193
       }
     ],
     "calendar": [
-      {
-        "date": "2025-12-21",
-        "count": 0
-      },
       {
         "date": "2025-12-22",
         "count": 0
@@ -1965,17 +1961,21 @@
       },
       {
         "date": "2026-12-19",
-        "count": 11
+        "count": 12
       },
       {
         "date": "2026-12-20",
-        "count": 12
+        "count": 18
+      },
+      {
+        "date": "2026-12-21",
+        "count": 62
       }
     ]
   },
   "totals": {
     "repos": 25,
     "stars": 14,
-    "contributions": 12448
+    "contributions": 12517
   }
 }
