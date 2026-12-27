@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T04:49:45+00:00",
+  "generated_at": "2026-12-27T04:37:48+00:00",
   "user": {
     "login": "kumagallium",
     "name": "kumagallium",
@@ -37,7 +37,7 @@
         "zettelkasten"
       ],
       "created_at": "2026-03-23",
-      "pushed_at": "2026-12-26"
+      "pushed_at": "2026-12-27"
     },
     {
       "name": "starrydata-stats",
@@ -57,7 +57,7 @@
         "thermoelectrics"
       ],
       "created_at": "2026-07-20",
-      "pushed_at": "2026-12-26"
+      "pushed_at": "2026-12-27"
     },
     {
       "name": "asterism",
@@ -69,7 +69,31 @@
       "forks": 0,
       "topics": [],
       "created_at": "2026-05-27",
-      "pushed_at": "2026-12-25"
+      "pushed_at": "2026-12-26"
+    },
+    {
+      "name": "labmine-front",
+      "description": null,
+      "html_url": "https://github.com/kumagallium/labmine-front",
+      "homepage": null,
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "created_at": "2021-09-29",
+      "pushed_at": "2026-12-26"
+    },
+    {
+      "name": "Crucible",
+      "description": "Self-hosted deployment platform for MCP servers — paste a GitHub URL to auto-build, deploy, and connect. Works with private repos.",
+      "html_url": "https://github.com/kumagallium/Crucible",
+      "homepage": "https://kumagallium.github.io/Crucible/",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "created_at": "2026-03-14",
+      "pushed_at": "2026-12-26"
     },
     {
       "name": "vue_photo_organizer",
@@ -108,18 +132,6 @@
       "pushed_at": "2026-12-24"
     },
     {
-      "name": "Crucible",
-      "description": "Self-hosted deployment platform for MCP servers — paste a GitHub URL to auto-build, deploy, and connect. Works with private repos.",
-      "html_url": "https://github.com/kumagallium/Crucible",
-      "homepage": "https://kumagallium.github.io/Crucible/",
-      "language": "Python",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "created_at": "2026-03-14",
-      "pushed_at": "2026-12-23"
-    },
-    {
       "name": "geo-logo",
       "description": "円と直線だけでロゴを構成的に設計する Web アプリ。完成ロゴと設計図を同一の幾何データから出力する。",
       "html_url": "https://github.com/kumagallium/geo-logo",
@@ -154,18 +166,6 @@
       "topics": [],
       "created_at": "2026-03-11",
       "pushed_at": "2026-12-22"
-    },
-    {
-      "name": "labmine-front",
-      "description": null,
-      "html_url": "https://github.com/kumagallium/labmine-front",
-      "homepage": null,
-      "language": "JavaScript",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "created_at": "2021-09-29",
-      "pushed_at": "2026-12-21"
     },
     {
       "name": "huitu-mcp",
@@ -361,11 +361,11 @@
       "count": 4
     },
     {
-      "name": "Vue",
+      "name": "JavaScript",
       "count": 2
     },
     {
-      "name": "JavaScript",
+      "name": "Vue",
       "count": 2
     },
     {
@@ -502,19 +502,15 @@
       },
       {
         "year": 2026,
-        "commits": 9935,
-        "pull_requests": 3392,
+        "commits": 10006,
+        "pull_requests": 3419,
         "issues": 5,
         "reviews": 0,
         "repositories": 12,
-        "total": 13344
+        "total": 13442
       }
     ],
     "calendar": [
-      {
-        "date": "2025-12-27",
-        "count": 0
-      },
       {
         "date": "2025-12-28",
         "count": 0
@@ -1957,7 +1953,7 @@
       },
       {
         "date": "2026-12-23",
-        "count": 333
+        "count": 334
       },
       {
         "date": "2026-12-24",
@@ -1969,13 +1965,17 @@
       },
       {
         "date": "2026-12-26",
-        "count": 42
+        "count": 93
+      },
+      {
+        "date": "2026-12-27",
+        "count": 46
       }
     ]
   },
   "totals": {
     "repos": 25,
     "stars": 12,
-    "contributions": 13668
+    "contributions": 13766
   }
 }
