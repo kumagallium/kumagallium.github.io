@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T05:39:23+00:00",
+  "generated_at": "2027-01-02T05:02:34+00:00",
   "user": {
     "login": "kumagallium",
     "name": "kumagallium",
@@ -17,7 +17,7 @@
       "html_url": "https://github.com/kumagallium/Graphium",
       "homepage": "https://kumagallium.github.io/Graphium/?intro=1",
       "language": "TypeScript",
-      "stars": 9,
+      "stars": 10,
       "forks": 1,
       "topics": [
         "ai-memory",
@@ -37,7 +37,7 @@
         "zettelkasten"
       ],
       "created_at": "2026-03-23",
-      "pushed_at": "2027-01-01"
+      "pushed_at": "2027-01-02"
     },
     {
       "name": "starrydata-stats",
@@ -57,6 +57,41 @@
         "thermoelectrics"
       ],
       "created_at": "2026-07-20",
+      "pushed_at": "2027-01-02"
+    },
+    {
+      "name": "huitu-mcp",
+      "description": "Unofficial MCP server that draws materials-science figures with huitu and shows them in MCP Apps hosts",
+      "html_url": "https://github.com/kumagallium/huitu-mcp",
+      "homepage": null,
+      "language": "Python",
+      "stars": 1,
+      "forks": 0,
+      "topics": [],
+      "created_at": "2026-12-07",
+      "pushed_at": "2027-01-01"
+    },
+    {
+      "name": "octivity",
+      "description": "Compare the activity of multiple GitHub repositories on a single timeline chart. Runs entirely in your browser.",
+      "html_url": "https://github.com/kumagallium/octivity",
+      "homepage": "https://kumagallium.github.io/octivity/",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "activity",
+        "chart",
+        "chartjs",
+        "commit-history",
+        "github",
+        "github-pages",
+        "repository-analytics",
+        "typescript",
+        "visualization",
+        "vite"
+      ],
+      "created_at": "2026-08-28",
       "pushed_at": "2027-01-01"
     },
     {
@@ -168,18 +203,6 @@
       "pushed_at": "2026-12-22"
     },
     {
-      "name": "huitu-mcp",
-      "description": "Unofficial MCP server that draws materials-science figures with huitu and shows them in MCP Apps hosts",
-      "html_url": "https://github.com/kumagallium/huitu-mcp",
-      "homepage": null,
-      "language": "Python",
-      "stars": 1,
-      "forks": 0,
-      "topics": [],
-      "created_at": "2026-12-07",
-      "pushed_at": "2026-12-18"
-    },
-    {
       "name": "graphium-gallery",
       "description": "Chart figure types for Graphium — a gallery of axis and appearance presets (JSON, no code)",
       "html_url": "https://github.com/kumagallium/graphium-gallery",
@@ -190,29 +213,6 @@
       "topics": [],
       "created_at": "2026-12-02",
       "pushed_at": "2026-12-07"
-    },
-    {
-      "name": "octivity",
-      "description": "Compare the activity of multiple GitHub repositories on a single timeline chart. Runs entirely in your browser.",
-      "html_url": "https://github.com/kumagallium/octivity",
-      "homepage": "https://kumagallium.github.io/octivity/",
-      "language": "TypeScript",
-      "stars": 0,
-      "forks": 0,
-      "topics": [
-        "activity",
-        "chart",
-        "chartjs",
-        "commit-history",
-        "github",
-        "github-pages",
-        "repository-analytics",
-        "typescript",
-        "visualization",
-        "vite"
-      ],
-      "created_at": "2026-08-28",
-      "pushed_at": "2026-12-01"
     },
     {
       "name": "ouchi-theater-support",
@@ -511,19 +511,15 @@
       },
       {
         "year": 2027,
-        "commits": 20,
-        "pull_requests": 8,
+        "commits": 106,
+        "pull_requests": 31,
         "issues": 0,
         "reviews": 0,
         "repositories": 0,
-        "total": 28
+        "total": 137
       }
     ],
     "calendar": [
-      {
-        "date": "2026-01-02",
-        "count": 0
-      },
       {
         "date": "2026-01-03",
         "count": 0
@@ -1978,13 +1974,17 @@
       },
       {
         "date": "2027-01-01",
-        "count": 28
+        "count": 100
+      },
+      {
+        "date": "2027-01-02",
+        "count": 37
       }
     ]
   },
   "totals": {
     "repos": 25,
-    "stars": 13,
-    "contributions": 14314
+    "stars": 14,
+    "contributions": 14423
   }
 }
